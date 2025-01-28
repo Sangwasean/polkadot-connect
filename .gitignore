@@ -6,7 +6,6 @@ vite.config.ts.timestamp-*.mjs
 
 .DS_Store
 .idea
-.vscode/*
 !.vscode/extensions.json
 *.njsproj
 *.ntvs*
@@ -24,3 +23,4 @@ npm-debug.log*
 pnpm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+config.bat

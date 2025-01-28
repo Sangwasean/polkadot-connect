@@ -1,7 +1,7 @@
 {
   "name": "@joinerdavid0213/polkadot-connect",
   "description": "Connect your DApp to Ethereum and Polkadot wallets with Polkadot Connect.",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "engines": {
     "node": ">=18.0.0"
   },
@@ -10,8 +10,8 @@
   "scripts": {
     "prepare": "husky",
     "prepublishOnly": "pnpm build",
-    "build": "pnpm run --recursive --stream build",
-    "dev": "pnpm run --recursive --stream --parallel dev",
+    "build": "node init && pnpm run --recursive --stream build",
+    "dev": "node init && pnpm run --recursive --stream --parallel dev",
     "lint": "pnpm run --recursive --stream lint",
     "format": "prettier --write \"**/*.{ts,tsx,css,md}\""
   },
